@@ -1,0 +1,35 @@
+{
+  "name": "BANDUL — Banten Peduli",
+  "short_name": "BANDUL",
+  "description": "Siaga Bencana Banten — Lapor darurat, akses layanan medis & sosial 24 jam.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B3D91",
+  "theme_color": "#0B3D91",
+  "lang": "id",
+  "categories": ["social", "utilities", "medical"],
+  "icons": [
+    {
+      "src": "https://fesbukbantennews.com/wp-content/uploads/2026/06/Logo-fbn-bulat.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://fesbukbantennews.com/wp-content/uploads/2026/06/Logo-fbn-bulat.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lapor Darurat",
+      "short_name": "Darurat",
+      "url": "./?action=panic",
+      "description": "Kirim laporan darurat bencana"
+    }
+  ]
+}
